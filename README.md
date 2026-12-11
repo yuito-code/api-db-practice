@@ -44,6 +44,7 @@ api-db-practice/
 ├── package.json
 ├── package-lock.json
 └── README.md
+```
 
 ## 学習内容
 
@@ -55,3 +56,13 @@ api-db-practice/
 - DBeaverによるデータベース管理
 - 環境変数による接続情報の管理
 - Git・GitHubによるバージョン管理
+
+## 追加したいところ
+
+残りの学習単元
+- エラーハンドリング例外処理 500エラー、404エラー、共通エラー処理
+- バリデーション Zodを使った入力チェック、不正なデータの防止
+- 環境変数・セキュリティ .env、.env.example、SQLインジェクション対策、CORS
+- APIの設計改善 Controller・Service・Repositoryへの役割分担、コードの整理
+- APIテスト Vitest・Supertestを使った自動テスト
+- CI/CD GitHub Actionsでテストを自動実行
